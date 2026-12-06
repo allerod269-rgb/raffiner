@@ -8,8 +8,6 @@ Den kører som en fork af sessionen (samme samtale og systemprompt), så den ram
 
 ## Installér
 
-Repoet er privat: du skal have læseadgang på GitHub, og din maskine skal have en git-adgang til github.com (en SSH-nøgle, eller `gh auth login` efterfulgt af `gh auth setup-git`).
-
 Ved prompten i en terminal-session:
 
 ```
