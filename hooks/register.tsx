@@ -57,9 +57,10 @@ export const register: Register = on => {
 
     const busy = await read($, isBusy)
     const u = await read($, undo)
-    // Desktop-appens felt sender ikke altid tastetryk til modden, så knappen
-    // står der altid, og selve tjekket sker, når man trykker.
-    if (e.props.isWorking && !busy) return next(e)
+    // Knappen står der altid, også mens Claude arbejder: så kan næste prompt
+    // raffineres, mens den forrige kører (fork bruger sessionens seneste kald).
+    // Desktop-appens felt sender ikke altid tastetryk til modden, så selve
+    // tjekket af kladden sker, når man trykker.
 
     const { Box, Button, Text } = $.ui.resolve(e)
 
