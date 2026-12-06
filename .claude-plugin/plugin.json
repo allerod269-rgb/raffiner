@@ -1,0 +1,1 @@
+{ "name": "raffiner", "version": "0.1.0", "description": "Én knap over beskedfeltet, der strammer prompten op uden at gøre den længere", "types": "./types/index.d.ts" }

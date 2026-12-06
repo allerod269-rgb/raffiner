@@ -1,0 +1,5 @@
+{
+  "name": "raffiner",
+  "owner": { "name": "allerod269-rgb" },
+  "plugins": [{ "name": "raffiner", "source": "./" }]
+}
